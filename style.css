@@ -1,0 +1,95 @@
+@media only screen and (max-width: 600px) {
+  body {
+    font-size: 16px;
+    margin: 0;
+    padding: 0;
+  }
+  header,
+  nav,
+  main,
+  footer {
+    padding: 10px;
+  }
+  img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+  }
+  .container {
+    width: 100%;
+    padding: 0 10px;
+    box-sizing: border-box;
+  }
+  h1,
+  h2,
+  h3 {
+    font-size: 1.2em;
+  }
+  button,
+  input,
+  select,
+  textarea {
+    font-size: 1em;
+    width: 100%;
+    box-sizing: border-box;
+  }
+  .flex {
+    flex-direction: column;
+    gap: 10px;
+  }
+  .hide-mobile {
+    display: none !important;
+  }
+}
+
+@media only screen and (max-width: 900px) {
+  .conteiner {
+    flex-direction: column;
+    width: 90%;
+    padding: 10px;
+    box-sizing: border-box;
+    align-items: center;
+  }
+  img {
+    width: 100%;
+    border-radius: 10px 10px 0 0;
+    margin-bottom: 10px;
+  }
+  .all {
+    width: 100%;
+    padding: 10px;
+  }
+}
+
+@media only screen and (max-width: 600px) {
+  .conteiner {
+    flex-direction: column;
+    width: 100%;
+    padding: 0;
+    border-radius: 0;
+    box-shadow: none;
+  }
+  img {
+    width: 100%;
+    border-radius: 0;
+    margin-bottom: 10px;
+  }
+  .all {
+    width: 100%;
+    padding: 10px;
+  }
+  .btn {
+    width: 100%;
+    font-size: 18px;
+    padding: 12px;
+  }
+  .price,
+  .old-price {
+    display: inline-block;
+    font-size: 1.2em;
+    margin-bottom: 10px;
+  }
+  .words {
+    text-align: center;
+  }
+}
